@@ -21,7 +21,6 @@ def find_UPC(first11):
     total = (odd_sum * 3) + even_sum
     return (10 - (total % 10)) % 10
 
-
 upc = input("Enter a 12-digit UPC: ")
 
 while len(upc) != 12 or not upc.isdigit():
