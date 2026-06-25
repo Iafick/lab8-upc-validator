@@ -24,7 +24,7 @@ def find_UPC(first11):
 upc = input("Enter a 12-digit UPC: ")
 
 while len(upc) != 12 or not upc.isdigit():
-    print("Error: UPC must be exactly 12 digits.")
+    print("Error: UPC must be exactly 12 digits.") # improved output formatting
     upc = input("Enter a 12-digit UPC: ")
 
 first11 = upc[:11]
